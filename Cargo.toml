@@ -2,7 +2,7 @@
 name = "sigmaos-pyalpm"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "GPL-3.0-or-later"
 description = "ALPM package management interface for SigmaOS"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyalpm"
 

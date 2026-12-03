@@ -1,6 +1,6 @@
 # SigmaOS-pyalpm
 
-SigmaOS pyalpm component (Arch Linux inspired)
+SigmaOS pyalpm component (SigmaOS inspired)
 
 - **Category:** Package Management
 - **Engine:** package_manager

@@ -1,7 +1,7 @@
 //! ALPM package management interface for SigmaOS.
 //!
 //! Provides package database operations: sync, install, remove, query.
-//! Inspired by Arch Linux's pyalpm but implemented as a standalone Rust crate.
+//! SigmaOS-native component's pyalpm but implemented as a standalone Rust crate.
 
 use std::collections::HashMap;
 use std::fmt;
