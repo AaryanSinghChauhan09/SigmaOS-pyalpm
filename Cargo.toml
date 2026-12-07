@@ -6,8 +6,10 @@ license = "GPL-3.0-or-later"
 description = "ALPM package management interface for SigmaOS"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyalpm"
 
-[dependencies]
-
 [lib]
 name = "sigmaos_pyalpm"
 path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

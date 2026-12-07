@@ -12,5 +12,5 @@ fn component_is_constructible_and_runnable() {
 
     // Assert
     assert!(res.is_ok());
-    assert_eq!(db.get_package("bash").unwrap().installed, true);
+    assert!(db.get_package("bash").unwrap().installed);
 }
