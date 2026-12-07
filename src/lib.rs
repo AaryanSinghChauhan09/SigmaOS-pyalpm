@@ -99,14 +99,18 @@ impl AlpmDatabase {
         if !self.synced {
             return Err(AlpmError::DatabaseNotInitialized);
         }
-        self.packages.get(name).ok_or_else(|| AlpmError::PackageNotFound(name.to_string()))
+        self.packages
+            .get(name)
+            .ok_or_else(|| AlpmError::PackageNotFound(name.to_string()))
     }
 
     pub fn install(&mut self, name: &str) -> Result<(), AlpmError> {
         if !self.synced {
             return Err(AlpmError::DatabaseNotInitialized);
         }
-        let pkg = self.packages.get_mut(name)
+        let pkg = self
+            .packages
+            .get_mut(name)
             .ok_or_else(|| AlpmError::PackageNotFound(name.to_string()))?;
         if pkg.installed {
             return Err(AlpmError::AlreadyInstalled(name.to_string()));
@@ -119,7 +123,9 @@ impl AlpmDatabase {
         if !self.synced {
             return Err(AlpmError::DatabaseNotInitialized);
         }
-        let pkg = self.packages.get_mut(name)
+        let pkg = self
+            .packages
+            .get_mut(name)
             .ok_or_else(|| AlpmError::PackageNotFound(name.to_string()))?;
         pkg.installed = false;
         Ok(())
