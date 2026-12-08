@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-pyalpm — ALPM package database CLI.
 //!
 //! Commands:

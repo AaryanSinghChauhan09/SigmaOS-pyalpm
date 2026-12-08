@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! ALPM package management interface for SigmaOS.
 //!
 //! Provides package database operations: sync, install, remove, query.
