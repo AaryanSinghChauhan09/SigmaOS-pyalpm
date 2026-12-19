@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pyalpm-maintenance
-description: Maintain SigmaOS-pyalpm (system): ALPM package management interface with database sync, install, remove, and query
+description: "Maintain SigmaOS-pyalpm (system): ALPM package management interface with database sync, install, remove, and query"
 ---
 
 # SigmaOS-pyalpm Maintenance & Parity Skill
