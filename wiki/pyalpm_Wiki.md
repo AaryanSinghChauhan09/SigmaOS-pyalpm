@@ -4,7 +4,7 @@ ALPM package management interface with database sync, install, remove, and query
 
 ## Component contract
 
-- **Provides:** package-management, alpm-interface, package-database
+- **Provides:** `package-management`, `alpm-interface`, `package-database`
 - **Maturity:** Implemented
 - **Language:** rust
 
