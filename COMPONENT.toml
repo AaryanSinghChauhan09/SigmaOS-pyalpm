@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "ALPM package management interface with database sync, install, remove, and query"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
